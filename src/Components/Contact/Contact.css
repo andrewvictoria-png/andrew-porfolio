@@ -1,0 +1,29 @@
+.contact {
+  background-color: #121212;
+  color: #ff8c00;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ff8c00;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  color: #cccccc;
+  margin: 10px 0;
+}
+
+.contact a {
+  color: #ff8c00;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
